@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070d1b"><title>iPhone — Six Invisible Details</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app">
+<header class="top"><div class="brand"><i></i>MOTION / INTERFACE <small>iPHONE · SIX INVISIBLE DETAILS</small></div><span>INTERACTION LAB</span></header>
+<section class="hero"><div class="progress"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="eyebrow">IPHONE · SIX INVISIBLE DETAILS</p><h1>Six details.<br><em>Now you'll feel them.</em></h1><p>Try each interaction. These small responses make touch interfaces feel direct, physical and forgiving.</p></section>
+
+<section class="detail" id="press">
+<div class="heading"><div><p class="eyebrow">DETAIL 01 — PRESS FEEDBACK</p><h2>Move on <em>touch.</em></h2><p>Respond on touch down, not on release.</p></div><span>01 / 06</span></div>
+<div class="compare">
+<article class="sample bad"><label>× WITHOUT</label><div class="metric"><b>120 ms</b><small>a whole tap before anything moves</small></div><button class="press-button delayed">Continue</button><div class="timeline"><span>TOUCH</span><i></i><b>BUTTON MOVES</b></div></article>
+<article class="sample good"><label>✓ ON IPHONE</label><div class="metric"><b>0 ms</b><small>shrinks the moment you touch</small></div><button class="press-button instant">Continue</button><div class="timeline"><span>TOUCH</span><i></i><b>BUTTON MOVES</b></div></article>
+</div>
+<div class="why"><span>WHY IT FEELS RIGHT</span><h3>Your finger gets an answer before it even lifts.</h3><strong>RULE&nbsp; Respond on touch down, not on release.</strong></div>
+</section>
+
+<section class="detail" id="springs">
+<div class="heading"><div><p class="eyebrow">DETAIL 02 — SPRINGS</p><h2>Springs, <em>not timers.</em></h2><p>Tap the object to compare a fixed-duration move with a spring that overshoots and settles.</p></div><span>02 / 06</span></div>
+<div class="compare">
+<article class="sample bad"><label>× WITHOUT</label><div class="metric"><b>300 ms</b><small>one speed, then a dead stop</small></div><button class="spring-track linear" data-motion="linear"><i></i></button><div class="curve linear-curve"></div></article>
+<article class="sample good"><label>✓ ON IPHONE</label><div class="metric"><b>1.5%</b><small>overshoot, then it settles · damping 0.8</small></div><button class="spring-track spring" data-motion="spring"><i></i></button><div class="curve spring-curve"></div></article>
+</div>
+<div class="why"><span>WHY IT FEELS RIGHT</span><h3>Real objects move that way, so your eye believes it.</h3><strong>RULE&nbsp; Use a spring, not a fixed timer.</strong></div>
+</section>
+
+<section class="detail" id="momentum">
+<div class="heading"><div><p class="eyebrow">DETAIL 03 — MOMENTUM</p><h2>Let it <em>glide.</em></h2><p>Drag the list quickly and release. The good version carries momentum after your finger lifts.</p></div><span>03 / 06</span></div>
+<div class="compare">
+<article class="sample bad"><label>× WITHOUT</label><div class="metric"><b id="badDistance">0 px</b><small>after release</small></div><div class="list-window no-glide" id="noGlide"><div class="fake-list"></div></div><div class="speed"><i></i></div></article>
+<article class="sample good"><label>✓ ON IPHONE</label><div class="metric"><b id="glideDistance">0 px</b><small>after release · 1000px glide</small></div><div class="list-window glide" id="glide"><div class="fake-list"></div></div><div class="speed"><i></i></div></article>
+</div>
+<div class="why"><span>VIDEO SPECIFICATION</span><h3>1000 px glide · rate 0.998</h3><strong>RULE&nbsp; Keep the scroll moving after release.</strong></div>
+</section>
+
+<section class="detail" id="rubber">
+<div class="heading"><div><p class="eyebrow">DETAIL 04 — RUBBER BAND</p><h2>The edge <em>stretches.</em></h2><p>Pull the list beyond its edge. The good version stretches with resistance, then springs back.</p></div><span>04 / 06</span></div>
+<div class="compare">
+<article class="sample bad"><label>× WITHOUT</label><div class="metric"><b>0 px</b><small>a wall at the top</small></div><div class="rubber-window rigid" id="rigid"><div class="fake-list"></div></div></article>
+<article class="sample good"><label>✓ ON IPHONE</label><div class="metric"><b id="rubberValue">0 px</b><small>200px pull → 86px stretch</small></div><div class="rubber-window elastic" id="elastic"><div class="fake-list"></div></div></article>
+</div>
+<div class="why"><span>TRY IT</span><h3>Drag down from the top edge of the lower list.</h3><strong>RULE&nbsp; Show the edge with a stretch.</strong></div>
+</section>
+
+<section class="detail" id="interrupt">
+<div class="heading"><div><p class="eyebrow">DETAIL 05 — INTERRUPTIBLE</p><h2>Change your <em>mind.</em></h2><p>Start closing, then tap again before it finishes. The good version reverses immediately.</p></div><span>05 / 06</span></div>
+<div class="compare">
+<article class="sample bad"><label>× WITHOUT</label><div class="metric"><b>180 ms</b><small>stuck finishing the old move</small></div><div class="interrupt-stage"><div class="interrupt-card slow" id="slowCard"><span></span><span></span><span></span><span></span><span></span></div></div><button class="action-btn" id="slowToggle">Tap to close / reopen</button></article>
+<article class="sample good"><label>✓ ON IPHONE</label><div class="metric"><b>0 ms</b><small>turns around mid-move</small></div><div class="interrupt-stage"><div class="interrupt-card fast" id="fastCard"><span></span><span></span><span></span><span></span><span></span></div></div><button class="action-btn" id="fastToggle">Tap to close / reopen</button></article>
+</div>
+<div class="why"><span>WHY IT FEELS RIGHT</span><h3>You never wait for an animation to finish.</h3><strong>RULE&nbsp; Let new input interrupt the current motion.</strong></div>
+</section>
+
+<section class="detail" id="corners">
+<div class="heading"><div><p class="eyebrow">DETAIL 06 — CONTINUOUS CORNERS</p><h2>Corners that <em>flow.</em></h2><p>Compare a standard rounded corner with a continuous curve.</p></div><span>06 / 06</span></div>
+<div class="compare corner-compare">
+<article class="sample bad"><label>× WITHOUT</label><div class="corner-demo standard"><div class="corner-square"></div><div class="magnify"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="68"/><path d="M20 22H75Q128 22 128 75V130"/></svg></div></div><div class="metric corner-metric"><b>1 jump</b><small>curve snaps at one point</small></div></article>
+<article class="sample good"><label>✓ ON IPHONE</label><div class="corner-demo continuous"><div class="corner-square"></div><div class="magnify"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="68"/><path d="M20 22C57 22 128 22 128 75V130"/></svg></div></div><div class="metric corner-metric"><b>0 jumps</b><small>the curve ramps in gently</small></div></article>
+</div>
+<div class="why"><span>WHY IT FEELS RIGHT</span><h3>A corner should feel like one continuous curve, not two shapes meeting.</h3><strong>RULE&nbsp; Use continuous corner geometry.</strong></div>
+</section>
+
+<section class="summary"><p class="eyebrow">IPHONE · SIX INVISIBLE DETAILS</p><h2>Small details.<br><em>Big difference.</em></h2><ol><li><b>01</b><span>Press feedback</span><small>0ms, not 120ms</small></li><li><b>02</b><span>Springs</span><small>damping 0.8 · 1.5% overshoot</small></li><li><b>03</b><span>Momentum</span><small>1000px glide · rate 0.998</small></li><li><b>04</b><span>Rubber band</span><small>200px pull → 86px stretch</small></li><li><b>05</b><span>Interruptible</span><small>reverse mid-animation</small></li><li><b>06</b><span>Continuous corners</span><small>0 jumps</small></li></ol></section>
+<footer>INTERACTIVE MOTION STUDY <span>RECREATED FROM THE VIDEO · HTML / CSS / JS</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
